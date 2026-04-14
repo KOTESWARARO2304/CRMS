@@ -22,8 +22,8 @@ A full-featured web-based Campus Recruitment Management System designed to strea
 ---
 ## 👤 Author
 
-**K.Kalyan saran**  
-📧 Email: [aravindmaddali306@gmail.com](mailto:am1590@srmist.edu.in)
+**P.Sai Koteswararao**  
+📧 Email: [skrwssa@gmail.com](mailto:pp3635@srmist.edu.in)
 
 
 ## 🔐 Login Credentials
